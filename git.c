@@ -1,3 +1,3 @@
 int main(){
-    printf("nz az nz, 1");
+    printf("nz az nz, 2");
 }
